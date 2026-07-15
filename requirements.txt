@@ -2,7 +2,7 @@ langchain
 PyPDF2
 openai
 wave
-streamlit==1.25.0
+streamlit==1.54.0
 tiktoken
 nltk
 #azure-cognitiveservices-speech
